@@ -258,7 +258,7 @@ def add_all(B, must):
     for w, ds in SIGHT:
         d = 50 if len(w) <= 5 else 66
         must(FL, "sight-words", d, "Listen. Which word do you hear?", w, ds,
-             audio=f"Listen. Which word do you hear? {w}. The word is: {w}.", audio_required=True,
+             audio=f"Listen. Which word do you hear? {w}. One more time: {w}.", audio_required=True,
              explain=f"The word was “{w}.” The others look similar, so read every letter.")
     CLOZE = [("Last night, the dog ___ under the table.", "slept", ["sleep", "sleeps", "sleeping"]),
              ("Tomorrow we ___ go to the beach.", "will", ["went", "was", "did"]),

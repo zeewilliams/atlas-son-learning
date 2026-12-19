@@ -3,7 +3,7 @@
 **A free, adaptive practice test for kindergarten through 2nd grade.**
 Math, reading, science, and social studies. 2,445 questions, a read-aloud voice, and a report that shows a parent exactly what to teach next.
 
-### ▶ [Open Atlas](LINK-COMING-SOON)
+### ▶ [Open Atlas](https://zeewilliams.github.io/atlas-son-learning/)
 
 ![Atlas start screen](screenshots/start.png)
 

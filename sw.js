@@ -2,7 +2,7 @@
    App files are replaced on each update. Voice recordings (audio/pNNN-*.mp3)
    have their content in their names, so they are kept across updates in
    "atlas-audio" and never downloaded twice. */
-const VERSION = "atlas-v4";
+const VERSION = "atlas-v5";
 const AUDIO = "atlas-audio";
 const FILES = [
   "./", "index.html", "styles.css", "engine.js", "voice.js", "app.js", "manifest.json",

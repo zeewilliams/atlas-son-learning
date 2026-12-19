@@ -5790,7 +5790,7 @@
     "behind"
    ],
    "answer": "because",
-   "audio": "Listen. Which word do you hear? because. The word is: because.",
+   "audio": "Listen. Which word do you hear? because. One more time: because.",
    "audioRequired": true,
    "supports": [],
    "explain": "The word was “because.” The others look similar, so read every letter.",
@@ -5818,7 +5818,7 @@
     "friend"
    ],
    "answer": "friend",
-   "audio": "Listen. Which word do you hear? friend. The word is: friend.",
+   "audio": "Listen. Which word do you hear? friend. One more time: friend.",
    "audioRequired": true,
    "supports": [],
    "explain": "The word was “friend.” The others look similar, so read every letter.",
@@ -5846,7 +5846,7 @@
     "world"
    ],
    "answer": "would",
-   "audio": "Listen. Which word do you hear? would. The word is: would.",
+   "audio": "Listen. Which word do you hear? would. One more time: would.",
    "audioRequired": true,
    "supports": [],
    "explain": "The word was “would.” The others look similar, so read every letter.",
@@ -5874,7 +5874,7 @@
     "three"
    ],
    "answer": "their",
-   "audio": "Listen. Which word do you hear? their. The word is: their.",
+   "audio": "Listen. Which word do you hear? their. One more time: their.",
    "audioRequired": true,
    "supports": [],
    "explain": "The word was “their.” The others look similar, so read every letter.",
@@ -5902,7 +5902,7 @@
     "though"
    ],
    "answer": "thought",
-   "audio": "Listen. Which word do you hear? thought. The word is: thought.",
+   "audio": "Listen. Which word do you hear? thought. One more time: thought.",
    "audioRequired": true,
    "supports": [],
    "explain": "The word was “thought.” The others look similar, so read every letter.",
@@ -5930,7 +5930,7 @@
     "again"
    ],
    "answer": "again",
-   "audio": "Listen. Which word do you hear? again. The word is: again.",
+   "audio": "Listen. Which word do you hear? again. One more time: again.",
    "audioRequired": true,
    "supports": [],
    "explain": "The word was “again.” The others look similar, so read every letter.",
@@ -5958,7 +5958,7 @@
     "people"
    ],
    "answer": "people",
-   "audio": "Listen. Which word do you hear? people. The word is: people.",
+   "audio": "Listen. Which word do you hear? people. One more time: people.",
    "audioRequired": true,
    "supports": [],
    "explain": "The word was “people.” The others look similar, so read every letter.",
@@ -5986,7 +5986,7 @@
     "were"
    ],
    "answer": "where",
-   "audio": "Listen. Which word do you hear? where. The word is: where.",
+   "audio": "Listen. Which word do you hear? where. One more time: where.",
    "audioRequired": true,
    "supports": [],
    "explain": "The word was “where.” The others look similar, so read every letter.",
@@ -6014,7 +6014,7 @@
     "does"
    ],
    "answer": "does",
-   "audio": "Listen. Which word do you hear? does. The word is: does.",
+   "audio": "Listen. Which word do you hear? does. One more time: does.",
    "audioRequired": true,
    "supports": [],
    "explain": "The word was “does.” The others look similar, so read every letter.",
@@ -6042,7 +6042,7 @@
     "every"
    ],
    "answer": "every",
-   "audio": "Listen. Which word do you hear? every. The word is: every.",
+   "audio": "Listen. Which word do you hear? every. One more time: every.",
    "audioRequired": true,
    "supports": [],
    "explain": "The word was “every.” The others look similar, so read every letter.",
@@ -6070,7 +6070,7 @@
     "know"
    ],
    "answer": "know",
-   "audio": "Listen. Which word do you hear? know. The word is: know.",
+   "audio": "Listen. Which word do you hear? know. One more time: know.",
    "audioRequired": true,
    "supports": [],
    "explain": "The word was “know.” The others look similar, so read every letter.",
@@ -6098,7 +6098,7 @@
     "eagle"
    ],
    "answer": "early",
-   "audio": "Listen. Which word do you hear? early. The word is: early.",
+   "audio": "Listen. Which word do you hear? early. One more time: early.",
    "audioRequired": true,
    "supports": [],
    "explain": "The word was “early.” The others look similar, so read every letter.",
@@ -6126,7 +6126,7 @@
     "arrow"
    ],
    "answer": "around",
-   "audio": "Listen. Which word do you hear? around. The word is: around.",
+   "audio": "Listen. Which word do you hear? around. One more time: around.",
    "audioRequired": true,
    "supports": [],
    "explain": "The word was “around.” The others look similar, so read every letter.",
@@ -6154,7 +6154,7 @@
     "yummy"
    ],
    "answer": "young",
-   "audio": "Listen. Which word do you hear? young. The word is: young.",
+   "audio": "Listen. Which word do you hear? young. One more time: young.",
    "audioRequired": true,
    "supports": [],
    "explain": "The word was “young.” The others look similar, so read every letter.",
@@ -6182,7 +6182,7 @@
     "light"
    ],
    "answer": "laugh",
-   "audio": "Listen. Which word do you hear? laugh. The word is: laugh.",
+   "audio": "Listen. Which word do you hear? laugh. One more time: laugh.",
    "audioRequired": true,
    "supports": [],
    "explain": "The word was “laugh.” The others look similar, so read every letter.",
@@ -6210,7 +6210,7 @@
     "engine"
    ],
    "answer": "enough",
-   "audio": "Listen. Which word do you hear? enough. The word is: enough.",
+   "audio": "Listen. Which word do you hear? enough. One more time: enough.",
    "audioRequired": true,
    "supports": [],
    "explain": "The word was “enough.” The others look similar, so read every letter.",
@@ -6238,7 +6238,7 @@
     "another"
    ],
    "answer": "answer",
-   "audio": "Listen. Which word do you hear? answer. The word is: answer.",
+   "audio": "Listen. Which word do you hear? answer. One more time: answer.",
    "audioRequired": true,
    "supports": [],
    "explain": "The word was “answer.” The others look similar, so read every letter.",
@@ -6266,7 +6266,7 @@
     "county"
    ],
    "answer": "country",
-   "audio": "Listen. Which word do you hear? country. The word is: country.",
+   "audio": "Listen. Which word do you hear? country. One more time: country.",
    "audioRequired": true,
    "supports": [],
    "explain": "The word was “country.” The others look similar, so read every letter.",
@@ -6294,7 +6294,7 @@
     "though"
    ],
    "answer": "though",
-   "audio": "Listen. Which word do you hear? though. The word is: though.",
+   "audio": "Listen. Which word do you hear? though. One more time: though.",
    "audioRequired": true,
    "supports": [],
    "explain": "The word was “though.” The others look similar, so read every letter.",
@@ -6322,7 +6322,7 @@
     "today"
    ],
    "answer": "toward",
-   "audio": "Listen. Which word do you hear? toward. The word is: toward.",
+   "audio": "Listen. Which word do you hear? toward. One more time: toward.",
    "audioRequired": true,
    "supports": [],
    "explain": "The word was “toward.” The others look similar, so read every letter.",
@@ -6350,7 +6350,7 @@
     "island"
    ],
    "answer": "island",
-   "audio": "Listen. Which word do you hear? island. The word is: island.",
+   "audio": "Listen. Which word do you hear? island. One more time: island.",
    "audioRequired": true,
    "supports": [],
    "explain": "The word was “island.” The others look similar, so read every letter.",
@@ -6378,7 +6378,7 @@
     "match"
    ],
    "answer": "watch",
-   "audio": "Listen. Which word do you hear? watch. The word is: watch.",
+   "audio": "Listen. Which word do you hear? watch. One more time: watch.",
    "audioRequired": true,
    "supports": [],
    "explain": "The word was “watch.” The others look similar, so read every letter.",
@@ -6406,7 +6406,7 @@
     "spinach"
    ],
    "answer": "special",
-   "audio": "Listen. Which word do you hear? special. The word is: special.",
+   "audio": "Listen. Which word do you hear? special. One more time: special.",
    "audioRequired": true,
    "supports": [],
    "explain": "The word was “special.” The others look similar, so read every letter.",
@@ -6434,7 +6434,7 @@
     "bottle"
    ],
    "answer": "beautiful",
-   "audio": "Listen. Which word do you hear? beautiful. The word is: beautiful.",
+   "audio": "Listen. Which word do you hear? beautiful. One more time: beautiful.",
    "audioRequired": true,
    "supports": [],
    "explain": "The word was “beautiful.” The others look similar, so read every letter.",
@@ -6462,7 +6462,7 @@
     "dinner"
    ],
    "answer": "different",
-   "audio": "Listen. Which word do you hear? different. The word is: different.",
+   "audio": "Listen. Which word do you hear? different. One more time: different.",
    "audioRequired": true,
    "supports": [],
    "explain": "The word was “different.” The others look similar, so read every letter.",

@@ -10,11 +10,13 @@ Each question's audio is split into sentences; every unique sentence is recorded
 and cached in --cache, so re-running only records new or changed sentences.
 """
 import argparse, hashlib, json, os, re, subprocess, sys, tempfile, time
+import prosody, pairs
 
 VOICE = "bf_isabella"      # Isabella, British woman
-SPEED = 0.9                # the pace chosen from the samples
+SPEED = 0.78               # the pace chosen from the samples (between "a little slower" and "slower")
 LANG = "en-gb"
 GAP = 0.30                 # seconds of silence after each sentence
+TONE = "v5"                # change to re-record when prosody.py changes
 BITRATE = "40k"
 PACK_BYTES = 1_000_000
 SAMPLE = "Hi! Listen to each question, then choose your answer."
@@ -41,15 +43,27 @@ def sentences(text):
             last = m.end()
         out.append(block[last:])
     parts = [s.strip() for s in out if s.strip()]
-    merged, i = [], 0
+    # Very short pieces ("Listen.", "friend.", a title) are recorded together with a
+    # neighbour, because said alone the voice adds an odd sound after them. The
+    # recording is then cut between them and a short pause is added (pairs.py).
+    short = lambda x: len(x.split()) < 3
+    ends_q = lambda x: x.rstrip("\"”’) ").endswith("?")
+    groups, i = [], 0
     while i < len(parts):
-        s = parts[i]
-        while len(s.split()) < 3 and i + 1 < len(parts):   # join "Listen." to the next sentence
+        g = [parts[i]]
+        while short(g[-1]) and i + 1 < len(parts):          # "Listen." + next sentence
             i += 1
-            s += " " + parts[i]
-        merged.append(s)
+            g.append(parts[i])
+        while (i + 1 < len(parts) and short(parts[i + 1]) and ends_q(g[-1])
+               and not parts[i + 1].startswith("Listen")):
+            i += 1                                          # "Which word do you hear?" + "friend."
+            g.append(parts[i])
+        if len(g) == 1 and short(g[0]) and groups:          # a short piece at the very end
+            groups[-1].append(g[0])
+        else:
+            groups.append(g)
         i += 1
-    return merged
+    return [pairs.SEP.join(g) for g in groups]
 
 # ---------------------------------------------------------------- what the voice should say
 # Phonics sounds, said the way a teacher says them (IPA for the voice engine).
@@ -66,6 +80,7 @@ def money(m):
     return d
 
 def speakable(s):
+    s = s.replace(pairs.SEP, " ")
     s = re.sub(r"_{2,}", "blank", s)
     for a, b in (("St.", "Saint"), ("Dr.", "Doctor"), ("Mr.", "Mister"), ("Mrs.", "Missus"), ("Jr.", "Junior"), ("Mt.", "Mount")):
         s = re.sub(r"\b" + re.escape(a) + r"(?=\s|$)", lambda m, b=b: b + ("." if m.end() == len(s) else ""), s)
@@ -111,22 +126,33 @@ def to_input(tok, s):
 
 # ---------------------------------------------------------------- main
 def main():
+    global SPEED
     ap = argparse.ArgumentParser()
     ap.add_argument("--model", required=True)
     ap.add_argument("--voices", required=True)
     ap.add_argument("--cache", default=os.path.join(HERE, ".audio-cache"))
     ap.add_argument("--only-record", action="store_true", help="record clips, skip packing")
     ap.add_argument("--limit", type=int, default=0, help="record at most this many new clips")
+    ap.add_argument("--speed", type=float, default=SPEED, help="speaking speed (1.0 = the voice's normal pace)")
     ap.add_argument("--shard", default="0/1", help="record only part i of n (run n copies side by side)")
     ap.add_argument("--partial", action="store_true", help="for testing: pack only questions already recorded")
     a = ap.parse_args()
+    SPEED = a.speed
     os.makedirs(a.cache, exist_ok=True)
 
     items = []
     for t in TESTS:
         items += json.load(open(os.path.join(ROOT, "data", f"{t}.json")))["items"]
-    plan = [("_sample", sentences(SAMPLE))] + [(it["id"], sentences(it["audio"])) for it in items]
-    key = lambda s: hashlib.sha1(f"{VOICE}|{SPEED}|{speakable(s)}".encode()).hexdigest()[:16]
+    # Each entry: (question id, [(sentence, tone)]). In end-punctuation questions every
+    # question rises, so the child hears the difference between ? ! and .
+    # Each entry: (question id, [(recording text, force_rise)]). Segments of one
+    # recording are separated by pairs.SEP.
+    def units(it):
+        force = it.get("skill") == "end-punctuation"
+        return [(u, force) for u in sentences(it["audio"])]
+    plan = [("_sample", [(u, False) for u in sentences(SAMPLE)])] + [(it["id"], units(it)) for it in items]
+    tones = lambda st: ",".join(prosody.kind(g, force_rise=st[1]) for g in st[0].split(pairs.SEP))
+    key = lambda st: hashlib.sha1(f"{VOICE}|{SPEED}|{TONE}|{tones(st)}|{st[0]}|{speakable(st[0])}".encode()).hexdigest()[:16]
     uniq = {}
     for _, ss in plan:
         for s in ss:
@@ -141,11 +167,30 @@ def main():
         from kokoro_onnx import Kokoro
         kk = Kokoro(a.model, a.voices)
         t0, done = time.time(), 0
+        gaps_ok, gaps_missed = 0, []
+        def alone(seg):
+            t, isp = to_input(kk.tokenizer, seg)
+            x, r = kk.create(t, voice=VOICE, speed=SPEED, lang=LANG, is_phonemes=isp)
+            return pairs.voiced_len(x, r)
         for k, s in mine[: a.limit or None]:
             if os.path.exists(os.path.join(a.cache, k + ".mp3")):
                 continue
-            text, is_ph = to_input(kk.tokenizer, s)
+            segs = s[0].split(pairs.SEP)
+            text, is_ph = to_input(kk.tokenizer, " ".join(segs))
             audio, sr = kk.create(text, voice=VOICE, speed=SPEED, lang=LANG, is_phonemes=is_ph)
+            cuts = pairs.find_cuts(audio, sr, [alone(g) for g in segs]) if len(segs) > 1 else []
+            if cuts:
+                edges = [0] + [c for c in cuts if c is not None] + [len(audio)]
+                with open(os.path.join(a.cache, f"cuts-{si}.jsonl"), "a") as qa:
+                    qa.write(json.dumps({"unit": s[0], "cuts": [None if c is None else round(c / sr, 2) for c in cuts],
+                                         "pieces": [round((edges[i + 1] - edges[i]) / sr, 2) for i in range(len(edges) - 1)]}) + "\n")
+            gaps_ok += sum(c is not None for c in cuts)
+            gaps_missed += [s[0] for c in cuts if c is None]
+            found = [k + 1 for k, c in enumerate(cuts) if c is not None]
+            def shape_piece(piece, first):
+                last = min([b for b in found if b > first] + [len(segs)])
+                return prosody.shape(piece, sr, " ".join(segs[first:last]), force_rise=s[1])
+            audio = pairs.with_pauses(audio, sr, cuts, shape_piece)
             audio = np.concatenate([audio, np.zeros(int(sr * GAP), dtype=audio.dtype)])
             with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as f:
                 wav = f.name
@@ -161,6 +206,8 @@ def main():
                 rate = (time.time() - t0) / done
                 print(f"  {done}/{len(mine)} recorded, ~{rate * (len(mine) - done) / 60:.0f} min left", flush=True)
         print(f"recorded {done} clips in {(time.time() - t0) / 60:.1f} min", flush=True)
+        if gaps_ok or gaps_missed:
+            print(f"pauses between short pieces: added {gaps_ok}, no clear gap {len(gaps_missed)} {gaps_missed[:5]}", flush=True)
         if done < len(todo) or sn > 1:
             return
     if a.only_record:
