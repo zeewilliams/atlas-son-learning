@@ -1,0 +1,987 @@
+{
+ "math": {
+  "count-objects": {
+   "label": "Counting objects (to 30)",
+   "khan": "https://www.khanacademy.org/search?page_search_query=counting+objects+kindergarten",
+   "youtube": "https://www.youtube.com/results?search_query=counting+objects+kindergarten+for+kids"
+  },
+  "ten-frames": {
+   "label": "Ten frames",
+   "khan": "https://www.khanacademy.org/search?page_search_query=ten+frames+kindergarten",
+   "youtube": "https://www.youtube.com/results?search_query=ten+frames+kindergarten+for+kids"
+  },
+  "counting-sequence": {
+   "label": "Counting forward and back to 120",
+   "khan": "https://www.khanacademy.org/search?page_search_query=counting+to+120+first+grade",
+   "youtube": "https://www.youtube.com/results?search_query=counting+to+120+first+grade+for+kids"
+  },
+  "number-words": {
+   "label": "Reading and writing number words",
+   "khan": "https://www.khanacademy.org/search?page_search_query=number+words+first+grade",
+   "youtube": "https://www.youtube.com/results?search_query=number+words+first+grade+for+kids"
+  },
+  "compare-groups": {
+   "label": "Comparing groups (more, fewer, how many more)",
+   "khan": "https://www.khanacademy.org/search?page_search_query=comparing+groups+more+fewer+kindergarten",
+   "youtube": "https://www.youtube.com/results?search_query=comparing+groups+more+fewer+kindergarten+for+kids"
+  },
+  "place-value": {
+   "label": "Place value: tens and ones, hundreds",
+   "khan": "https://www.khanacademy.org/search?page_search_query=place+value+tens+and+ones",
+   "youtube": "https://www.youtube.com/results?search_query=place+value+tens+and+ones+for+kids"
+  },
+  "base-ten-blocks": {
+   "label": "Base-ten blocks",
+   "khan": "https://www.khanacademy.org/search?page_search_query=base+ten+blocks+place+value",
+   "youtube": "https://www.youtube.com/results?search_query=base+ten+blocks+place+value+for+kids"
+  },
+  "expanded-form": {
+   "label": "Expanded form",
+   "khan": "https://www.khanacademy.org/search?page_search_query=expanded+form+second+grade",
+   "youtube": "https://www.youtube.com/results?search_query=expanded+form+second+grade+for+kids"
+  },
+  "compare-numbers": {
+   "label": "Comparing numbers with > < =",
+   "khan": "https://www.khanacademy.org/search?page_search_query=greater+than+less+than+symbols",
+   "youtube": "https://www.youtube.com/results?search_query=greater+than+less+than+symbols+for+kids"
+  },
+  "order-numbers": {
+   "label": "Ordering three-digit numbers",
+   "khan": "https://www.khanacademy.org/search?page_search_query=comparing+three+digit+numbers",
+   "youtube": "https://www.youtube.com/results?search_query=comparing+three+digit+numbers+for+kids"
+  },
+  "even-odd": {
+   "label": "Even and odd numbers",
+   "khan": "https://www.khanacademy.org/search?page_search_query=even+and+odd+numbers",
+   "youtube": "https://www.youtube.com/results?search_query=even+and+odd+numbers+for+kids"
+  },
+  "ten-more-ten-less": {
+   "label": "10 more, 10 less, 100 more, 100 less",
+   "khan": "https://www.khanacademy.org/search?page_search_query=10+more+10+less",
+   "youtube": "https://www.youtube.com/results?search_query=10+more+10+less+for+kids"
+  },
+  "number-line": {
+   "label": "Reading number lines",
+   "khan": "https://www.khanacademy.org/search?page_search_query=number+line+first+grade",
+   "youtube": "https://www.youtube.com/results?search_query=number+line+first+grade+for+kids"
+  },
+  "fractions": {
+   "label": "Halves, thirds, and fourths",
+   "khan": "https://www.khanacademy.org/search?page_search_query=halves+thirds+fourths+fractions",
+   "youtube": "https://www.youtube.com/results?search_query=halves+thirds+fourths+fractions+for+kids"
+  },
+  "add-within-20": {
+   "label": "Adding within 20 (make a ten, doubles)",
+   "khan": "https://www.khanacademy.org/search?page_search_query=addition+within+20+strategies",
+   "youtube": "https://www.youtube.com/results?search_query=addition+within+20+strategies+for+kids"
+  },
+  "subtract-within-20": {
+   "label": "Subtracting within 20",
+   "khan": "https://www.khanacademy.org/search?page_search_query=subtraction+within+20+strategies",
+   "youtube": "https://www.youtube.com/results?search_query=subtraction+within+20+strategies+for+kids"
+  },
+  "add-two-digit": {
+   "label": "Adding two-digit numbers",
+   "khan": "https://www.khanacademy.org/search?page_search_query=two+digit+addition+with+regrouping",
+   "youtube": "https://www.youtube.com/results?search_query=two+digit+addition+with+regrouping+for+kids"
+  },
+  "subtract-two-digit": {
+   "label": "Subtracting two-digit numbers",
+   "khan": "https://www.khanacademy.org/search?page_search_query=two+digit+subtraction+with+regrouping",
+   "youtube": "https://www.youtube.com/results?search_query=two+digit+subtraction+with+regrouping+for+kids"
+  },
+  "add-subtract-within-1000": {
+   "label": "Adding and subtracting within 1000",
+   "khan": "https://www.khanacademy.org/search?page_search_query=add+and+subtract+within+1000",
+   "youtube": "https://www.youtube.com/results?search_query=add+and+subtract+within+1000+for+kids"
+  },
+  "add-three-numbers": {
+   "label": "Adding three numbers",
+   "khan": "https://www.khanacademy.org/search?page_search_query=adding+three+numbers+first+grade",
+   "youtube": "https://www.youtube.com/results?search_query=adding+three+numbers+first+grade+for+kids"
+  },
+  "arrays": {
+   "label": "Arrays and repeated addition",
+   "khan": "https://www.khanacademy.org/search?page_search_query=arrays+repeated+addition+second+grade",
+   "youtube": "https://www.youtube.com/results?search_query=arrays+repeated+addition+second+grade+for+kids"
+  },
+  "equal-groups": {
+   "label": "Equal groups",
+   "khan": "https://www.khanacademy.org/search?page_search_query=equal+groups+repeated+addition",
+   "youtube": "https://www.youtube.com/results?search_query=equal+groups+repeated+addition+for+kids"
+  },
+  "addition-word-problem": {
+   "label": "Addition word problems",
+   "khan": "https://www.khanacademy.org/search?page_search_query=addition+word+problems+first+grade",
+   "youtube": "https://www.youtube.com/results?search_query=addition+word+problems+first+grade+for+kids"
+  },
+  "missing-part-word-problem": {
+   "label": "Word problems with a missing part",
+   "khan": "https://www.khanacademy.org/search?page_search_query=change+unknown+word+problems",
+   "youtube": "https://www.youtube.com/results?search_query=change+unknown+word+problems+for+kids"
+  },
+  "start-unknown-word-problem": {
+   "label": "Word problems where the start is unknown",
+   "khan": "https://www.khanacademy.org/search?page_search_query=start+unknown+word+problems",
+   "youtube": "https://www.youtube.com/results?search_query=start+unknown+word+problems+for+kids"
+  },
+  "subtraction-word-problem": {
+   "label": "Subtraction word problems",
+   "khan": "https://www.khanacademy.org/search?page_search_query=subtraction+word+problems+first+grade",
+   "youtube": "https://www.youtube.com/results?search_query=subtraction+word+problems+first+grade+for+kids"
+  },
+  "compare-word-problem": {
+   "label": "Comparison word problems (how many more/fewer)",
+   "khan": "https://www.khanacademy.org/search?page_search_query=comparison+word+problems+how+many+more",
+   "youtube": "https://www.youtube.com/results?search_query=comparison+word+problems+how+many+more+for+kids"
+  },
+  "two-step-word-problem": {
+   "label": "Two-step word problems",
+   "khan": "https://www.khanacademy.org/search?page_search_query=two+step+word+problems+second+grade",
+   "youtube": "https://www.youtube.com/results?search_query=two+step+word+problems+second+grade+for+kids"
+  },
+  "money-word-problem": {
+   "label": "Money word problems",
+   "khan": "https://www.khanacademy.org/search?page_search_query=money+word+problems+second+grade",
+   "youtube": "https://www.youtube.com/results?search_query=money+word+problems+second+grade+for+kids"
+  },
+  "missing-number": {
+   "label": "Finding the missing number",
+   "khan": "https://www.khanacademy.org/search?page_search_query=missing+addend",
+   "youtube": "https://www.youtube.com/results?search_query=missing+addend+for+kids"
+  },
+  "equal-sign": {
+   "label": "What the equal sign means",
+   "khan": "https://www.khanacademy.org/search?page_search_query=meaning+of+the+equal+sign",
+   "youtube": "https://www.youtube.com/results?search_query=meaning+of+the+equal+sign+for+kids"
+  },
+  "fact-families": {
+   "label": "Fact families",
+   "khan": "https://www.khanacademy.org/search?page_search_query=fact+families+addition+subtraction",
+   "youtube": "https://www.youtube.com/results?search_query=fact+families+addition+subtraction+for+kids"
+  },
+  "number-patterns": {
+   "label": "Number patterns and rules",
+   "khan": "https://www.khanacademy.org/search?page_search_query=number+patterns+rule",
+   "youtube": "https://www.youtube.com/results?search_query=number+patterns+rule+for+kids"
+  },
+  "repeating-patterns": {
+   "label": "Repeating patterns",
+   "khan": "https://www.khanacademy.org/search?page_search_query=repeating+patterns+kindergarten",
+   "youtube": "https://www.youtube.com/results?search_query=repeating+patterns+kindergarten+for+kids"
+  },
+  "input-output": {
+   "label": "In-and-out tables",
+   "khan": "https://www.khanacademy.org/search?page_search_query=input+output+tables",
+   "youtube": "https://www.youtube.com/results?search_query=input+output+tables+for+kids"
+  },
+  "properties-of-addition": {
+   "label": "Addition properties (turn-around facts)",
+   "khan": "https://www.khanacademy.org/search?page_search_query=commutative+property+addition+first+grade",
+   "youtube": "https://www.youtube.com/results?search_query=commutative+property+addition+first+grade+for+kids"
+  },
+  "true-false-equations": {
+   "label": "True or false number sentences",
+   "khan": "https://www.khanacademy.org/search?page_search_query=true+or+false+equations+first+grade",
+   "youtube": "https://www.youtube.com/results?search_query=true+or+false+equations+first+grade+for+kids"
+  },
+  "identify-shapes": {
+   "label": "Naming 2D shapes",
+   "khan": "https://www.khanacademy.org/search?page_search_query=2d+shapes+names",
+   "youtube": "https://www.youtube.com/results?search_query=2d+shapes+names+for+kids"
+  },
+  "shape-attributes": {
+   "label": "Sides and vertices",
+   "khan": "https://www.khanacademy.org/search?page_search_query=sides+and+vertices+of+shapes",
+   "youtube": "https://www.youtube.com/results?search_query=sides+and+vertices+of+shapes+for+kids"
+  },
+  "3d-shapes": {
+   "label": "3D shapes",
+   "khan": "https://www.khanacademy.org/search?page_search_query=3d+shapes+faces+edges+vertices",
+   "youtube": "https://www.youtube.com/results?search_query=3d+shapes+faces+edges+vertices+for+kids"
+  },
+  "partition-shapes": {
+   "label": "Splitting shapes into equal parts",
+   "khan": "https://www.khanacademy.org/search?page_search_query=partition+shapes+halves+fourths",
+   "youtube": "https://www.youtube.com/results?search_query=partition+shapes+halves+fourths+for+kids"
+  },
+  "positional-words": {
+   "label": "Position words (above, below, beside)",
+   "khan": "https://www.khanacademy.org/search?page_search_query=positional+words+kindergarten",
+   "youtube": "https://www.youtube.com/results?search_query=positional+words+kindergarten+for+kids"
+  },
+  "compose-shapes": {
+   "label": "Putting shapes together",
+   "khan": "https://www.khanacademy.org/search?page_search_query=composing+shapes",
+   "youtube": "https://www.youtube.com/results?search_query=composing+shapes+for+kids"
+  },
+  "area-squares": {
+   "label": "Counting square units",
+   "khan": "https://www.khanacademy.org/search?page_search_query=counting+square+units+area",
+   "youtube": "https://www.youtube.com/results?search_query=counting+square+units+area+for+kids"
+  },
+  "time-hour": {
+   "label": "Telling time to the hour",
+   "khan": "https://www.khanacademy.org/search?page_search_query=telling+time+to+the+hour",
+   "youtube": "https://www.youtube.com/results?search_query=telling+time+to+the+hour+for+kids"
+  },
+  "time-half-hour": {
+   "label": "Telling time to the half hour",
+   "khan": "https://www.khanacademy.org/search?page_search_query=telling+time+half+hour",
+   "youtube": "https://www.youtube.com/results?search_query=telling+time+half+hour+for+kids"
+  },
+  "time-five-minutes": {
+   "label": "Telling time to 5 minutes",
+   "khan": "https://www.khanacademy.org/search?page_search_query=telling+time+to+five+minutes",
+   "youtube": "https://www.youtube.com/results?search_query=telling+time+to+five+minutes+for+kids"
+  },
+  "count-coins": {
+   "label": "Counting coins",
+   "khan": "https://www.khanacademy.org/search?page_search_query=counting+coins",
+   "youtube": "https://www.youtube.com/results?search_query=counting+coins+for+kids"
+  },
+  "identify-coins": {
+   "label": "Knowing coin names and values",
+   "khan": "https://www.khanacademy.org/search?page_search_query=coin+values+penny+nickel+dime+quarter",
+   "youtube": "https://www.youtube.com/results?search_query=coin+values+penny+nickel+dime+quarter+for+kids"
+  },
+  "measure-length": {
+   "label": "Measuring with a ruler",
+   "khan": "https://www.khanacademy.org/search?page_search_query=measuring+length+with+a+ruler",
+   "youtube": "https://www.youtube.com/results?search_query=measuring+length+with+a+ruler+for+kids"
+  },
+  "compare-weight": {
+   "label": "Heavier and lighter",
+   "khan": "https://www.khanacademy.org/search?page_search_query=heavier+lighter+balance+scale",
+   "youtube": "https://www.youtube.com/results?search_query=heavier+lighter+balance+scale+for+kids"
+  },
+  "calendar": {
+   "label": "Reading a calendar",
+   "khan": "https://www.khanacademy.org/search?page_search_query=reading+a+calendar",
+   "youtube": "https://www.youtube.com/results?search_query=reading+a+calendar+for+kids"
+  },
+  "bar-graphs": {
+   "label": "Bar graphs",
+   "khan": "https://www.khanacademy.org/search?page_search_query=bar+graphs+first+grade",
+   "youtube": "https://www.youtube.com/results?search_query=bar+graphs+first+grade+for+kids"
+  },
+  "pictographs": {
+   "label": "Picture graphs with a key",
+   "khan": "https://www.khanacademy.org/search?page_search_query=picture+graphs+with+key",
+   "youtube": "https://www.youtube.com/results?search_query=picture+graphs+with+key+for+kids"
+  },
+  "tally-charts": {
+   "label": "Tally charts",
+   "khan": "https://www.khanacademy.org/search?page_search_query=tally+charts",
+   "youtube": "https://www.youtube.com/results?search_query=tally+charts+for+kids"
+  }
+ },
+ "reading": {
+  "rhyming": {
+   "label": "Rhyming words",
+   "khan": "https://www.khanacademy.org/search?page_search_query=rhyming+words",
+   "youtube": "https://www.youtube.com/results?search_query=rhyming+words+for+kids"
+  },
+  "beginning-sounds": {
+   "label": "Beginning sounds",
+   "khan": "https://www.khanacademy.org/search?page_search_query=beginning+sounds+phonics",
+   "youtube": "https://www.youtube.com/results?search_query=beginning+sounds+phonics+for+kids"
+  },
+  "ending-sounds": {
+   "label": "Ending sounds",
+   "khan": "https://www.khanacademy.org/search?page_search_query=ending+sounds+phonics",
+   "youtube": "https://www.youtube.com/results?search_query=ending+sounds+phonics+for+kids"
+  },
+  "vowel-sounds": {
+   "label": "Middle (vowel) sounds",
+   "khan": "https://www.khanacademy.org/search?page_search_query=short+vowel+sounds",
+   "youtube": "https://www.youtube.com/results?search_query=short+vowel+sounds+for+kids"
+  },
+  "syllables": {
+   "label": "Counting syllables",
+   "khan": "https://www.khanacademy.org/search?page_search_query=syllables+for+kids",
+   "youtube": "https://www.youtube.com/results?search_query=syllables+for+kids+for+kids"
+  },
+  "phoneme-count": {
+   "label": "Counting sounds in words",
+   "khan": "https://www.khanacademy.org/search?page_search_query=segmenting+phonemes",
+   "youtube": "https://www.youtube.com/results?search_query=segmenting+phonemes+for+kids"
+  },
+  "phoneme-change": {
+   "label": "Changing sounds to make new words",
+   "khan": "https://www.khanacademy.org/search?page_search_query=phoneme+substitution",
+   "youtube": "https://www.youtube.com/results?search_query=phoneme+substitution+for+kids"
+  },
+  "decode-words": {
+   "label": "Decoding words",
+   "khan": "https://www.khanacademy.org/search?page_search_query=decoding+words+phonics",
+   "youtube": "https://www.youtube.com/results?search_query=decoding+words+phonics+for+kids"
+  },
+  "long-vowels": {
+   "label": "Long vowel sounds",
+   "khan": "https://www.khanacademy.org/search?page_search_query=long+vowel+sounds",
+   "youtube": "https://www.youtube.com/results?search_query=long+vowel+sounds+for+kids"
+  },
+  "vowel-teams": {
+   "label": "Vowel teams and r-controlled vowels",
+   "khan": "https://www.khanacademy.org/search?page_search_query=vowel+teams",
+   "youtube": "https://www.youtube.com/results?search_query=vowel+teams+for+kids"
+  },
+  "blends-digraphs": {
+   "label": "Blends and digraphs (bl, st, sh, ch, th)",
+   "khan": "https://www.khanacademy.org/search?page_search_query=blends+and+digraphs",
+   "youtube": "https://www.youtube.com/results?search_query=blends+and+digraphs+for+kids"
+  },
+  "silent-e": {
+   "label": "Silent e (magic e)",
+   "khan": "https://www.khanacademy.org/search?page_search_query=silent+e+words",
+   "youtube": "https://www.youtube.com/results?search_query=silent+e+words+for+kids"
+  },
+  "compound-words": {
+   "label": "Compound words",
+   "khan": "https://www.khanacademy.org/search?page_search_query=compound+words",
+   "youtube": "https://www.youtube.com/results?search_query=compound+words+for+kids"
+  },
+  "prefixes-suffixes": {
+   "label": "Prefixes and suffixes (un-, re-, -ful, -less)",
+   "khan": "https://www.khanacademy.org/search?page_search_query=prefixes+and+suffixes",
+   "youtube": "https://www.youtube.com/results?search_query=prefixes+and+suffixes+for+kids"
+  },
+  "contractions": {
+   "label": "Contractions",
+   "khan": "https://www.khanacademy.org/search?page_search_query=contractions",
+   "youtube": "https://www.youtube.com/results?search_query=contractions+for+kids"
+  },
+  "plurals-endings": {
+   "label": "Plurals and -ed endings",
+   "khan": "https://www.khanacademy.org/search?page_search_query=irregular+plurals+and+past+tense",
+   "youtube": "https://www.youtube.com/results?search_query=irregular+plurals+and+past+tense+for+kids"
+  },
+  "sentence-conventions": {
+   "label": "Capitals and punctuation",
+   "khan": "https://www.khanacademy.org/search?page_search_query=capital+letters+and+punctuation",
+   "youtube": "https://www.youtube.com/results?search_query=capital+letters+and+punctuation+for+kids"
+  },
+  "complete-sentences": {
+   "label": "Complete sentences",
+   "khan": "https://www.khanacademy.org/search?page_search_query=complete+sentences",
+   "youtube": "https://www.youtube.com/results?search_query=complete+sentences+for+kids"
+  },
+  "end-punctuation": {
+   "label": "End marks (. ? !)",
+   "khan": "https://www.khanacademy.org/search?page_search_query=end+punctuation",
+   "youtube": "https://www.youtube.com/results?search_query=end+punctuation+for+kids"
+  },
+  "abc-order": {
+   "label": "ABC order",
+   "khan": "https://www.khanacademy.org/search?page_search_query=alphabetical+order",
+   "youtube": "https://www.youtube.com/results?search_query=alphabetical+order+for+kids"
+  },
+  "capitalization": {
+   "label": "Capitalizing names, places, days",
+   "khan": "https://www.khanacademy.org/search?page_search_query=capitalization+rules",
+   "youtube": "https://www.youtube.com/results?search_query=capitalization+rules+for+kids"
+  },
+  "sight-words": {
+   "label": "Sight words",
+   "khan": "https://www.khanacademy.org/search?page_search_query=first+grade+sight+words",
+   "youtube": "https://www.youtube.com/results?search_query=first+grade+sight+words+for+kids"
+  },
+  "sentence-completion": {
+   "label": "Choosing the right word in a sentence",
+   "khan": "https://www.khanacademy.org/search?page_search_query=verb+tense+and+pronouns+first+grade",
+   "youtube": "https://www.youtube.com/results?search_query=verb+tense+and+pronouns+first+grade+for+kids"
+  },
+  "synonyms": {
+   "label": "Synonyms",
+   "khan": "https://www.khanacademy.org/search?page_search_query=synonyms",
+   "youtube": "https://www.youtube.com/results?search_query=synonyms+for+kids"
+  },
+  "antonyms": {
+   "label": "Antonyms (opposites)",
+   "khan": "https://www.khanacademy.org/search?page_search_query=antonyms",
+   "youtube": "https://www.youtube.com/results?search_query=antonyms+for+kids"
+  },
+  "context-clues": {
+   "label": "Context clues",
+   "khan": "https://www.khanacademy.org/search?page_search_query=context+clues",
+   "youtube": "https://www.youtube.com/results?search_query=context+clues+for+kids"
+  },
+  "multiple-meaning-words": {
+   "label": "Multiple-meaning words",
+   "khan": "https://www.khanacademy.org/search?page_search_query=multiple+meaning+words",
+   "youtube": "https://www.youtube.com/results?search_query=multiple+meaning+words+for+kids"
+  },
+  "word-categories": {
+   "label": "Sorting words into categories",
+   "khan": "https://www.khanacademy.org/search?page_search_query=word+categories",
+   "youtube": "https://www.youtube.com/results?search_query=word+categories+for+kids"
+  },
+  "shades-of-meaning": {
+   "label": "Shades of meaning",
+   "khan": "https://www.khanacademy.org/search?page_search_query=shades+of+meaning",
+   "youtube": "https://www.youtube.com/results?search_query=shades+of+meaning+for+kids"
+  },
+  "word-relationships": {
+   "label": "Word relationships (analogies)",
+   "khan": "https://www.khanacademy.org/search?page_search_query=analogies",
+   "youtube": "https://www.youtube.com/results?search_query=analogies+for+kids"
+  },
+  "picture-vocabulary": {
+   "label": "Vocabulary words",
+   "khan": "https://www.khanacademy.org/search?page_search_query=vocabulary+words",
+   "youtube": "https://www.youtube.com/results?search_query=vocabulary+words+for+kids"
+  },
+  "story-details": {
+   "label": "Finding details in a story",
+   "khan": "https://www.khanacademy.org/search?page_search_query=key+details+in+a+story",
+   "youtube": "https://www.youtube.com/results?search_query=key+details+in+a+story+for+kids"
+  },
+  "problem-solution": {
+   "label": "Problem and solution",
+   "khan": "https://www.khanacademy.org/search?page_search_query=problem+and+solution",
+   "youtube": "https://www.youtube.com/results?search_query=problem+and+solution+for+kids"
+  },
+  "inference": {
+   "label": "Making inferences",
+   "khan": "https://www.khanacademy.org/search?page_search_query=making+inferences",
+   "youtube": "https://www.youtube.com/results?search_query=making+inferences+for+kids"
+  },
+  "sequence": {
+   "label": "Sequence (first, next, last)",
+   "khan": "https://www.khanacademy.org/search?page_search_query=sequencing+a+story",
+   "youtube": "https://www.youtube.com/results?search_query=sequencing+a+story+for+kids"
+  },
+  "vocab-in-context": {
+   "label": "Word meaning from the story",
+   "khan": "https://www.khanacademy.org/search?page_search_query=vocabulary+in+context",
+   "youtube": "https://www.youtube.com/results?search_query=vocabulary+in+context+for+kids"
+  },
+  "character-feelings": {
+   "label": "How characters feel",
+   "khan": "https://www.khanacademy.org/search?page_search_query=character+feelings",
+   "youtube": "https://www.youtube.com/results?search_query=character+feelings+for+kids"
+  },
+  "central-message": {
+   "label": "Lesson or central message",
+   "khan": "https://www.khanacademy.org/search?page_search_query=central+message",
+   "youtube": "https://www.youtube.com/results?search_query=central+message+for+kids"
+  },
+  "cause-effect": {
+   "label": "Cause and effect",
+   "khan": "https://www.khanacademy.org/search?page_search_query=cause+and+effect",
+   "youtube": "https://www.youtube.com/results?search_query=cause+and+effect+for+kids"
+  },
+  "figurative-language": {
+   "label": "Figurative language (similes, describing words)",
+   "khan": "https://www.khanacademy.org/search?page_search_query=similes",
+   "youtube": "https://www.youtube.com/results?search_query=similes+for+kids"
+  },
+  "character-traits": {
+   "label": "Character traits",
+   "khan": "https://www.khanacademy.org/search?page_search_query=character+traits",
+   "youtube": "https://www.youtube.com/results?search_query=character+traits+for+kids"
+  },
+  "real-or-make-believe": {
+   "label": "Real or make-believe",
+   "khan": "https://www.khanacademy.org/search?page_search_query=fiction+vs+nonfiction",
+   "youtube": "https://www.youtube.com/results?search_query=fiction+vs+nonfiction+for+kids"
+  },
+  "rhyme-in-poems": {
+   "label": "Rhyme in poems",
+   "khan": "https://www.khanacademy.org/search?page_search_query=rhyme+in+poetry",
+   "youtube": "https://www.youtube.com/results?search_query=rhyme+in+poetry+for+kids"
+  },
+  "poem-details": {
+   "label": "Understanding poems",
+   "khan": "https://www.khanacademy.org/search?page_search_query=reading+poetry",
+   "youtube": "https://www.youtube.com/results?search_query=reading+poetry+for+kids"
+  },
+  "poem-craft": {
+   "label": "Sound words in poems",
+   "khan": "https://www.khanacademy.org/search?page_search_query=onomatopoeia",
+   "youtube": "https://www.youtube.com/results?search_query=onomatopoeia+for+kids"
+  },
+  "main-idea": {
+   "label": "Main idea",
+   "khan": "https://www.khanacademy.org/search?page_search_query=main+idea",
+   "youtube": "https://www.youtube.com/results?search_query=main+idea+for+kids"
+  },
+  "key-details": {
+   "label": "Key details in nonfiction",
+   "khan": "https://www.khanacademy.org/search?page_search_query=key+details+informational+text",
+   "youtube": "https://www.youtube.com/results?search_query=key+details+informational+text+for+kids"
+  },
+  "authors-purpose": {
+   "label": "Author's purpose",
+   "khan": "https://www.khanacademy.org/search?page_search_query=author%27s+purpose",
+   "youtube": "https://www.youtube.com/results?search_query=author%27s+purpose+for+kids"
+  },
+  "fact-opinion": {
+   "label": "Fact and opinion",
+   "khan": "https://www.khanacademy.org/search?page_search_query=fact+and+opinion",
+   "youtube": "https://www.youtube.com/results?search_query=fact+and+opinion+for+kids"
+  },
+  "authors-craft": {
+   "label": "Why authors compare things",
+   "khan": "https://www.khanacademy.org/search?page_search_query=author%27s+craft+comparisons",
+   "youtube": "https://www.youtube.com/results?search_query=author%27s+craft+comparisons+for+kids"
+  },
+  "compare-contrast": {
+   "label": "Compare and contrast",
+   "khan": "https://www.khanacademy.org/search?page_search_query=compare+and+contrast",
+   "youtube": "https://www.youtube.com/results?search_query=compare+and+contrast+for+kids"
+  },
+  "text-features": {
+   "label": "Text features",
+   "khan": "https://www.khanacademy.org/search?page_search_query=text+features",
+   "youtube": "https://www.youtube.com/results?search_query=text+features+for+kids"
+  },
+  "compare-texts": {
+   "label": "Comparing two texts",
+   "khan": "https://www.khanacademy.org/search?page_search_query=compare+two+texts+same+topic",
+   "youtube": "https://www.youtube.com/results?search_query=compare+two+texts+same+topic+for+kids"
+  },
+  "genre": {
+   "label": "Kinds of texts (genres)",
+   "khan": "https://www.khanacademy.org/search?page_search_query=genres+of+literature",
+   "youtube": "https://www.youtube.com/results?search_query=genres+of+literature+for+kids"
+  }
+ },
+ "science": {
+  "plant-growth-data": {
+   "label": "Reading plant-growth graphs",
+   "khan": "https://www.khanacademy.org/search?page_search_query=plant+growth+bar+graph",
+   "youtube": "https://www.youtube.com/results?search_query=plant+growth+bar+graph+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=plant+growth+bar+graph"
+  },
+  "weather-data": {
+   "label": "Reading weather graphs",
+   "khan": "https://www.khanacademy.org/search?page_search_query=weather+bar+graph",
+   "youtube": "https://www.youtube.com/results?search_query=weather+bar+graph+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=weather+bar+graph"
+  },
+  "thermometers": {
+   "label": "Reading a thermometer",
+   "khan": "https://www.khanacademy.org/search?page_search_query=reading+a+thermometer",
+   "youtube": "https://www.youtube.com/results?search_query=reading+a+thermometer+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=reading+a+thermometer"
+  },
+  "animal-data": {
+   "label": "Tally charts and pictographs about animals",
+   "khan": "https://www.khanacademy.org/search?page_search_query=tally+chart+pictograph",
+   "youtube": "https://www.youtube.com/results?search_query=tally+chart+pictograph+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=tally+chart+pictograph"
+  },
+  "animal-bodies": {
+   "label": "Animal body parts and what they do",
+   "khan": "https://www.khanacademy.org/search?page_search_query=animal+body+parts+and+functions",
+   "youtube": "https://www.youtube.com/results?search_query=animal+body+parts+and+functions+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=animal+body+parts+and+functions"
+  },
+  "measuring-tools": {
+   "label": "Measuring like a scientist",
+   "khan": "https://www.khanacademy.org/search?page_search_query=measuring+length+with+a+ruler",
+   "youtube": "https://www.youtube.com/results?search_query=measuring+length+with+a+ruler+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=measuring+length+with+a+ruler"
+  },
+  "force-and-motion": {
+   "label": "Pushes, pulls, and motion",
+   "khan": "https://www.khanacademy.org/search?page_search_query=push+and+pull+force+and+motion",
+   "youtube": "https://www.youtube.com/results?search_query=push+and+pull+force+and+motion+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=push+and+pull+force+and+motion"
+  },
+  "sink-and-float": {
+   "label": "Sink or float",
+   "khan": "https://www.khanacademy.org/search?page_search_query=sink+or+float",
+   "youtube": "https://www.youtube.com/results?search_query=sink+or+float+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=sink+or+float"
+  },
+  "measuring-mass": {
+   "label": "Measuring mass with a balance",
+   "khan": "https://www.khanacademy.org/search?page_search_query=measuring+mass+balance",
+   "youtube": "https://www.youtube.com/results?search_query=measuring+mass+balance+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=measuring+mass+balance"
+  },
+  "weather": {
+   "label": "Weather",
+   "khan": "https://www.khanacademy.org/search?page_search_query=weather",
+   "youtube": "https://www.youtube.com/results?search_query=weather+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=weather"
+  },
+  "life-cycles": {
+   "label": "Life cycles",
+   "khan": "https://www.khanacademy.org/search?page_search_query=life+cycles",
+   "youtube": "https://www.youtube.com/results?search_query=life+cycles+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=life+cycles"
+  },
+  "plant-parts": {
+   "label": "Parts of a plant",
+   "khan": "https://www.khanacademy.org/search?page_search_query=parts+of+a+plant",
+   "youtube": "https://www.youtube.com/results?search_query=parts+of+a+plant+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=parts+of+a+plant"
+  },
+  "science-tools": {
+   "label": "Science tools",
+   "khan": "https://www.khanacademy.org/search?page_search_query=science+tools",
+   "youtube": "https://www.youtube.com/results?search_query=science+tools+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=science+tools"
+  },
+  "lab-safety": {
+   "label": "Science safety",
+   "khan": "https://www.khanacademy.org/search?page_search_query=science+safety+rules",
+   "youtube": "https://www.youtube.com/results?search_query=science+safety+rules+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=science+safety+rules"
+  },
+  "observe-and-senses": {
+   "label": "Observing with the five senses",
+   "khan": "https://www.khanacademy.org/search?page_search_query=five+senses+observation",
+   "youtube": "https://www.youtube.com/results?search_query=five+senses+observation+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=five+senses+observation"
+  },
+  "science-practices": {
+   "label": "How scientists work (fair tests)",
+   "khan": "https://www.khanacademy.org/search?page_search_query=scientific+method",
+   "youtube": "https://www.youtube.com/results?search_query=scientific+method+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=scientific+method"
+  },
+  "measurement-units": {
+   "label": "Units of measurement",
+   "khan": "https://www.khanacademy.org/search?page_search_query=units+of+measurement",
+   "youtube": "https://www.youtube.com/results?search_query=units+of+measurement+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=units+of+measurement"
+  },
+  "scientists-and-careers": {
+   "label": "Kinds of scientists",
+   "khan": "https://www.khanacademy.org/search?page_search_query=types+of+scientists",
+   "youtube": "https://www.youtube.com/results?search_query=types+of+scientists+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=types+of+scientists"
+  },
+  "sun-moon-stars": {
+   "label": "Sun, Moon, stars, and planets",
+   "khan": "https://www.khanacademy.org/search?page_search_query=sun+moon+stars+planets",
+   "youtube": "https://www.youtube.com/results?search_query=sun+moon+stars+planets+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=sun+moon+stars+planets"
+  },
+  "shadows": {
+   "label": "Shadows",
+   "khan": "https://www.khanacademy.org/search?page_search_query=shadows",
+   "youtube": "https://www.youtube.com/results?search_query=shadows+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=shadows"
+  },
+  "seasons": {
+   "label": "Seasons",
+   "khan": "https://www.khanacademy.org/search?page_search_query=four+seasons",
+   "youtube": "https://www.youtube.com/results?search_query=four+seasons+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=four+seasons"
+  },
+  "weather-safety": {
+   "label": "Storms and weather safety",
+   "khan": "https://www.khanacademy.org/search?page_search_query=severe+weather+safety",
+   "youtube": "https://www.youtube.com/results?search_query=severe+weather+safety+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=severe+weather+safety"
+  },
+  "earth-materials": {
+   "label": "Rocks, soil, and natural resources",
+   "khan": "https://www.khanacademy.org/search?page_search_query=rocks+soil+natural+resources",
+   "youtube": "https://www.youtube.com/results?search_query=rocks+soil+natural+resources+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=rocks+soil+natural+resources"
+  },
+  "earth-surface": {
+   "label": "Land and water on Earth",
+   "khan": "https://www.khanacademy.org/search?page_search_query=landforms+and+bodies+of+water",
+   "youtube": "https://www.youtube.com/results?search_query=landforms+and+bodies+of+water+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=landforms+and+bodies+of+water"
+  },
+  "earth-changes": {
+   "label": "How Earth's surface changes",
+   "khan": "https://www.khanacademy.org/search?page_search_query=erosion+weathering",
+   "youtube": "https://www.youtube.com/results?search_query=erosion+weathering+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=erosion+weathering"
+  },
+  "patterns-in-sky": {
+   "label": "Patterns in the sky (day, night, year)",
+   "khan": "https://www.khanacademy.org/search?page_search_query=day+and+night+earth+rotation",
+   "youtube": "https://www.youtube.com/results?search_query=day+and+night+earth+rotation+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=day+and+night+earth+rotation"
+  },
+  "states-of-matter": {
+   "label": "Solids, liquids, and gases",
+   "khan": "https://www.khanacademy.org/search?page_search_query=states+of+matter",
+   "youtube": "https://www.youtube.com/results?search_query=states+of+matter+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=states+of+matter"
+  },
+  "properties": {
+   "label": "Properties of objects",
+   "khan": "https://www.khanacademy.org/search?page_search_query=properties+of+matter",
+   "youtube": "https://www.youtube.com/results?search_query=properties+of+matter+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=properties+of+matter"
+  },
+  "changes-in-matter": {
+   "label": "Changes in matter",
+   "khan": "https://www.khanacademy.org/search?page_search_query=physical+changes",
+   "youtube": "https://www.youtube.com/results?search_query=physical+changes+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=physical+changes"
+  },
+  "simple-machines": {
+   "label": "Simple machines",
+   "khan": "https://www.khanacademy.org/search?page_search_query=simple+machines",
+   "youtube": "https://www.youtube.com/results?search_query=simple+machines+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=simple+machines"
+  },
+  "magnets": {
+   "label": "Magnets",
+   "khan": "https://www.khanacademy.org/search?page_search_query=magnets",
+   "youtube": "https://www.youtube.com/results?search_query=magnets+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=magnets"
+  },
+  "sound": {
+   "label": "Sound and vibration",
+   "khan": "https://www.khanacademy.org/search?page_search_query=sound+vibration",
+   "youtube": "https://www.youtube.com/results?search_query=sound+vibration+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=sound+vibration"
+  },
+  "light": {
+   "label": "Light",
+   "khan": "https://www.khanacademy.org/search?page_search_query=light+and+shadows",
+   "youtube": "https://www.youtube.com/results?search_query=light+and+shadows+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=light+and+shadows"
+  },
+  "heat-and-energy": {
+   "label": "Heat and energy",
+   "khan": "https://www.khanacademy.org/search?page_search_query=heat+energy",
+   "youtube": "https://www.youtube.com/results?search_query=heat+energy+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=heat+energy"
+  },
+  "materials": {
+   "label": "Materials and mixtures",
+   "khan": "https://www.khanacademy.org/search?page_search_query=materials+and+mixtures",
+   "youtube": "https://www.youtube.com/results?search_query=materials+and+mixtures+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=materials+and+mixtures"
+  },
+  "living-nonliving": {
+   "label": "Living and nonliving things",
+   "khan": "https://www.khanacademy.org/search?page_search_query=living+and+nonliving+things",
+   "youtube": "https://www.youtube.com/results?search_query=living+and+nonliving+things+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=living+and+nonliving+things"
+  },
+  "plant-needs": {
+   "label": "What plants need",
+   "khan": "https://www.khanacademy.org/search?page_search_query=what+plants+need+to+grow",
+   "youtube": "https://www.youtube.com/results?search_query=what+plants+need+to+grow+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=what+plants+need+to+grow"
+  },
+  "animal-groups": {
+   "label": "Animal groups (mammals, birds, reptiles...)",
+   "khan": "https://www.khanacademy.org/search?page_search_query=animal+classification",
+   "youtube": "https://www.youtube.com/results?search_query=animal+classification+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=animal+classification"
+  },
+  "habitats": {
+   "label": "Habitats and adaptations",
+   "khan": "https://www.khanacademy.org/search?page_search_query=animal+habitats+adaptations",
+   "youtube": "https://www.youtube.com/results?search_query=animal+habitats+adaptations+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=animal+habitats+adaptations"
+  },
+  "food-chains": {
+   "label": "Food chains",
+   "khan": "https://www.khanacademy.org/search?page_search_query=food+chains",
+   "youtube": "https://www.youtube.com/results?search_query=food+chains+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=food+chains"
+  },
+  "human-body": {
+   "label": "The human body",
+   "khan": "https://www.khanacademy.org/search?page_search_query=human+body+organs",
+   "youtube": "https://www.youtube.com/results?search_query=human+body+organs+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=human+body+organs"
+  },
+  "florida-ecosystems": {
+   "label": "Florida ecosystems (Everglades, reefs)",
+   "khan": "https://www.khanacademy.org/search?page_search_query=Florida+Everglades+ecosystem",
+   "youtube": "https://www.youtube.com/results?search_query=Florida+Everglades+ecosystem+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=Florida+Everglades+ecosystem"
+  }
+ },
+ "social_studies": {
+  "map-directions": {
+   "label": "Directions on a map (N, S, E, W)",
+   "khan": "https://www.khanacademy.org/search?page_search_query=cardinal+directions+map",
+   "youtube": "https://www.youtube.com/results?search_query=cardinal+directions+map+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=cardinal+directions+map"
+  },
+  "map-grids": {
+   "label": "Map grids",
+   "khan": "https://www.khanacademy.org/search?page_search_query=map+grid+coordinates",
+   "youtube": "https://www.youtube.com/results?search_query=map+grid+coordinates+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=map+grid+coordinates"
+  },
+  "map-keys": {
+   "label": "Map keys and symbols",
+   "khan": "https://www.khanacademy.org/search?page_search_query=map+key+symbols",
+   "youtube": "https://www.youtube.com/results?search_query=map+key+symbols+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=map+key+symbols"
+  },
+  "timelines": {
+   "label": "Timelines",
+   "khan": "https://www.khanacademy.org/search?page_search_query=timelines",
+   "youtube": "https://www.youtube.com/results?search_query=timelines+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=timelines"
+  },
+  "holidays": {
+   "label": "American holidays",
+   "khan": "https://www.khanacademy.org/search?page_search_query=national+holidays",
+   "youtube": "https://www.youtube.com/results?search_query=national+holidays+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=national+holidays"
+  },
+  "money-and-prices": {
+   "label": "Money and prices",
+   "khan": "https://www.khanacademy.org/search?page_search_query=counting+money+buying",
+   "youtube": "https://www.youtube.com/results?search_query=counting+money+buying+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=counting+money+buying"
+  },
+  "earning-income": {
+   "label": "Earning money",
+   "khan": "https://www.khanacademy.org/search?page_search_query=earning+income",
+   "youtube": "https://www.youtube.com/results?search_query=earning+income+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=earning+income"
+  },
+  "saving-and-spending": {
+   "label": "Saving and spending",
+   "khan": "https://www.khanacademy.org/search?page_search_query=saving+and+spending+money",
+   "youtube": "https://www.youtube.com/results?search_query=saving+and+spending+money+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=saving+and+spending+money"
+  },
+  "voting": {
+   "label": "Voting",
+   "khan": "https://www.khanacademy.org/search?page_search_query=voting",
+   "youtube": "https://www.youtube.com/results?search_query=voting+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=voting"
+  },
+  "community-data": {
+   "label": "Picture graphs about our community",
+   "khan": "https://www.khanacademy.org/search?page_search_query=picture+graph",
+   "youtube": "https://www.youtube.com/results?search_query=picture+graph+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=picture+graph"
+  },
+  "rules-and-laws": {
+   "label": "Rules and laws",
+   "khan": "https://www.khanacademy.org/search?page_search_query=rules+and+laws",
+   "youtube": "https://www.youtube.com/results?search_query=rules+and+laws+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=rules+and+laws"
+  },
+  "government": {
+   "label": "Government and leaders",
+   "khan": "https://www.khanacademy.org/search?page_search_query=local+state+national+government",
+   "youtube": "https://www.youtube.com/results?search_query=local+state+national+government+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=local+state+national+government"
+  },
+  "symbols": {
+   "label": "American symbols",
+   "khan": "https://www.khanacademy.org/search?page_search_query=American+symbols",
+   "youtube": "https://www.youtube.com/results?search_query=American+symbols+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=American+symbols"
+  },
+  "citizenship": {
+   "label": "Good citizenship",
+   "khan": "https://www.khanacademy.org/search?page_search_query=good+citizenship",
+   "youtube": "https://www.youtube.com/results?search_query=good+citizenship+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=good+citizenship"
+  },
+  "community-helpers": {
+   "label": "Community helpers",
+   "khan": "https://www.khanacademy.org/search?page_search_query=community+helpers",
+   "youtube": "https://www.youtube.com/results?search_query=community+helpers+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=community+helpers"
+  },
+  "past-and-present": {
+   "label": "Past and present",
+   "khan": "https://www.khanacademy.org/search?page_search_query=past+and+present",
+   "youtube": "https://www.youtube.com/results?search_query=past+and+present+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=past+and+present"
+  },
+  "famous-americans": {
+   "label": "Famous Americans",
+   "khan": "https://www.khanacademy.org/search?page_search_query=famous+Americans+biography",
+   "youtube": "https://www.youtube.com/results?search_query=famous+Americans+biography+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=famous+Americans+biography"
+  },
+  "american-history": {
+   "label": "American and Florida history",
+   "khan": "https://www.khanacademy.org/search?page_search_query=Florida+history",
+   "youtube": "https://www.youtube.com/results?search_query=Florida+history+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=Florida+history"
+  },
+  "maps-and-globes": {
+   "label": "Maps and globes",
+   "khan": "https://www.khanacademy.org/search?page_search_query=maps+and+globes",
+   "youtube": "https://www.youtube.com/results?search_query=maps+and+globes+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=maps+and+globes"
+  },
+  "continents-oceans": {
+   "label": "Continents and oceans",
+   "khan": "https://www.khanacademy.org/search?page_search_query=continents+and+oceans",
+   "youtube": "https://www.youtube.com/results?search_query=continents+and+oceans+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=continents+and+oceans"
+  },
+  "landforms": {
+   "label": "Landforms and bodies of water",
+   "khan": "https://www.khanacademy.org/search?page_search_query=landforms",
+   "youtube": "https://www.youtube.com/results?search_query=landforms+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=landforms"
+  },
+  "states-and-places": {
+   "label": "States, cities, and Florida places",
+   "khan": "https://www.khanacademy.org/search?page_search_query=Florida+geography",
+   "youtube": "https://www.youtube.com/results?search_query=Florida+geography+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=Florida+geography"
+  },
+  "people-and-environment": {
+   "label": "People and the environment",
+   "khan": "https://www.khanacademy.org/search?page_search_query=how+people+change+the+environment",
+   "youtube": "https://www.youtube.com/results?search_query=how+people+change+the+environment+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=how+people+change+the+environment"
+  },
+  "cultures": {
+   "label": "Cultures and traditions",
+   "khan": "https://www.khanacademy.org/search?page_search_query=cultures+and+traditions",
+   "youtube": "https://www.youtube.com/results?search_query=cultures+and+traditions+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=cultures+and+traditions"
+  },
+  "needs-and-wants": {
+   "label": "Needs and wants",
+   "khan": "https://www.khanacademy.org/search?page_search_query=needs+and+wants",
+   "youtube": "https://www.youtube.com/results?search_query=needs+and+wants+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=needs+and+wants"
+  },
+  "goods-and-services": {
+   "label": "Goods and services",
+   "khan": "https://www.khanacademy.org/search?page_search_query=goods+and+services",
+   "youtube": "https://www.youtube.com/results?search_query=goods+and+services+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=goods+and+services"
+  },
+  "producers-and-consumers": {
+   "label": "Producers and consumers",
+   "khan": "https://www.khanacademy.org/search?page_search_query=producers+and+consumers",
+   "youtube": "https://www.youtube.com/results?search_query=producers+and+consumers+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=producers+and+consumers"
+  },
+  "money-and-saving": {
+   "label": "Money, saving, and trading",
+   "khan": "https://www.khanacademy.org/search?page_search_query=saving+money+and+bartering",
+   "youtube": "https://www.youtube.com/results?search_query=saving+money+and+bartering+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=saving+money+and+bartering"
+  },
+  "scarcity-and-choice": {
+   "label": "Scarcity and choices",
+   "khan": "https://www.khanacademy.org/search?page_search_query=scarcity+and+choice",
+   "youtube": "https://www.youtube.com/results?search_query=scarcity+and+choice+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=scarcity+and+choice"
+  },
+  "jobs": {
+   "label": "Jobs",
+   "khan": "https://www.khanacademy.org/search?page_search_query=jobs",
+   "youtube": "https://www.youtube.com/results?search_query=jobs+for+kids",
+   "pbs": "https://www.pbslearningmedia.org/search/?q=jobs"
+  }
+ }
+}

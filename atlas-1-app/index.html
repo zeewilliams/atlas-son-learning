@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>Atlas practice test</title>
+<meta name="claude:search" content="Atlas is an adaptive practice test for kindergarten through second grade in math, reading, science, and social studies. A child picks a subject and answers questions on a plain black-and-white test screen with read-aloud audio, pictures, and an answer mask; the test gets harder or easier with each answer. At the end, a parent report shows an estimated score, results by strand, every missed question with an explanation, and teaching links. It resembles a computer-adaptive school screener.">
+<meta name="description" content="Free adaptive K–2 practice test: math, reading, science, and social studies, with a parent report and teaching links.">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="app">
+  <header class="topbar"><div class="brand"><b>Atlas</b><span>Practice Test</span></div></header>
+  <p class="loading">Loading Atlas…</p>
+</main>
+<div id="dialog" class="dialog" hidden></div>
+<script src="engine.js"></script>
+<script src="voice.js"></script>
+<script src="app.js"></script>
+<script>
+if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
+  addEventListener("load", function () { navigator.serviceWorker.register("sw.js").catch(function () {}); });
+}
+</script>
+</body>
+</html>
